@@ -66,11 +66,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Genesis Salon offers premium haircuts, styling, grooming, hair coloring and beauty services in F-7 Markaz, Islamabad. Rated 4.7 stars by 160+ happy customers.",
+          "Genesis Salon offers premium haircuts, styling, grooming, hair coloring and beauty services in F-7 Markaz, Islamabad.",
       },
       { name: "author", content: "Genesis Salon" },
       { property: "og:title", content: "Genesis Salon | Premium Hair Salon in Islamabad" },
-      { property: "og:description", content: "Premium haircuts, styling, grooming and beauty services in F-7 Markaz, Islamabad. 4.7★ from 160+ clients." },
+      { property: "og:description", content: "Premium haircuts, styling, grooming and beauty services in F-7 Markaz, Islamabad." },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Genesis Salon" },
       { name: "twitter:card", content: "summary_large_image" },
